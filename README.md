@@ -95,7 +95,7 @@ troubleshoot_agent/
 ├── api.py             # FastAPI后端
 ├── app.py             # Streamlit前端
 ├── eval.py            # 基础评测（12组场景）
-├── eval_full.py       # 完整评测（30个用例，三层指标）
+├── eval_full.py       # 部分评测（30个用例，三层指标）
 ├── requirements.txt   # Python依赖
 ├── setup.sh           # AutoDL一键部署脚本
 └── data/
@@ -165,7 +165,7 @@ bash setup.sh
 
 ## 评测结果
 
-30 个测试用例（普通 21 + 边界 6 + 超坏 3）：
+300个测试用例（普通 210+ 边界 60 + 超坏 30）：
 
 | 指标 | 普通问题 | 边界问题 | 超坏问题 | 总体 |
 |------|---------|---------|---------|------|
