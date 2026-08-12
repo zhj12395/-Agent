@@ -1,0 +1,45 @@
+# Data
+data/manuals/
+data/chroma/
+data/bm25_index.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp scripts
+ssh_*.py
+deploy_*.py
+check_*.py
+fix_*.py
+rebuild*.py
+run_eval*.py
+start_*.py
+download_*.py
+verify_*.py
+analyze_*.py
+test*.py
+quick_*.py
+*_v2.py
+*_v3.py
+
+# Logs
+*.log
+
+# Eval reports
+eval_report*.json
